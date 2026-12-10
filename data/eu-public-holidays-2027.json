@@ -1,0 +1,453 @@
+{
+  "year": 2027,
+  "countries": [
+    "DE",
+    "NL",
+    "FR",
+    "GB",
+    "SE",
+    "NO"
+  ],
+  "holidays": [
+    {
+      "country": "DE",
+      "date": "2027-01-01",
+      "name": "Neujahr",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-03-26",
+      "name": "Karfreitag",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-03-29",
+      "name": "Ostermontag",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-05-01",
+      "name": "Tag der Arbeit",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-05-06",
+      "name": "Christi Himmelfahrt",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-05-17",
+      "name": "Pfingstmontag",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-10-03",
+      "name": "Tag der Deutschen Einheit",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-12-25",
+      "name": "1. Weihnachtstag",
+      "scope": "national"
+    },
+    {
+      "country": "DE",
+      "date": "2027-12-26",
+      "name": "2. Weihnachtstag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-01-01",
+      "name": "Nieuwjaarsdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-03-28",
+      "name": "Eerste Paasdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-03-29",
+      "name": "Tweede Paasdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-04-27",
+      "name": "Koningsdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-05-05",
+      "name": "Bevrijdingsdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-05-06",
+      "name": "Hemelvaartsdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-05-16",
+      "name": "Eerste Pinksterdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-05-17",
+      "name": "Tweede Pinksterdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-12-25",
+      "name": "Eerste Kerstdag",
+      "scope": "national"
+    },
+    {
+      "country": "NL",
+      "date": "2027-12-26",
+      "name": "Tweede Kerstdag",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-01-01",
+      "name": "Jour de l'an",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-03-29",
+      "name": "Lundi de Paques",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-05-01",
+      "name": "Fete du Travail",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-05-06",
+      "name": "Ascension",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-05-08",
+      "name": "Victoire 1945",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-05-17",
+      "name": "Lundi de Pentecote",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-07-14",
+      "name": "Fete nationale",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-08-15",
+      "name": "Assomption",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-11-01",
+      "name": "Toussaint",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-11-11",
+      "name": "Armistice 1918",
+      "scope": "national"
+    },
+    {
+      "country": "FR",
+      "date": "2027-12-25",
+      "name": "Noel",
+      "scope": "national"
+    },
+    {
+      "country": "GB",
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "scope": "england_wales"
+    },
+    {
+      "country": "GB",
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "scope": "england_wales"
+    },
+    {
+      "country": "GB",
+      "date": "2027-03-29",
+      "name": "Easter Monday",
+      "scope": "england_wales"
+    },
+    {
+      "country": "GB",
+      "date": "2027-05-03",
+      "name": "Early May Bank Holiday",
+      "scope": "england_wales"
+    },
+    {
+      "country": "GB",
+      "date": "2027-05-31",
+      "name": "Spring Bank Holiday",
+      "scope": "england_wales"
+    },
+    {
+      "country": "GB",
+      "date": "2027-08-30",
+      "name": "Summer Bank Holiday",
+      "scope": "england_wales"
+    },
+    {
+      "country": "GB",
+      "date": "2027-12-27",
+      "name": "Christmas Day (substitute)",
+      "scope": "england_wales"
+    },
+    {
+      "country": "GB",
+      "date": "2027-12-28",
+      "name": "Boxing Day (substitute)",
+      "scope": "england_wales"
+    },
+    {
+      "country": "SE",
+      "date": "2027-01-01",
+      "name": "Nyarsdagen",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-01-06",
+      "name": "Trettondedag jul",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-03-26",
+      "name": "Langfredagen",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-03-29",
+      "name": "Annandag pask",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-05-01",
+      "name": "Forsta maj",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-05-06",
+      "name": "Kristi himmelsfardsdag",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-06-06",
+      "name": "Sveriges nationaldag",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-06-26",
+      "name": "Midsommardagen",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-11-06",
+      "name": "Alla helgons dag",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-12-25",
+      "name": "Juldagen",
+      "scope": "national"
+    },
+    {
+      "country": "SE",
+      "date": "2027-12-26",
+      "name": "Annandag jul",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-01-01",
+      "name": "Forste nyttarsdag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-03-25",
+      "name": "Skjaertorsdag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-03-26",
+      "name": "Langfredag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-03-29",
+      "name": "Andre paskedag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-05-01",
+      "name": "Arbeidernes dag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-05-06",
+      "name": "Kristi himmelfartsdag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-05-17",
+      "name": "Grunnlovsdag / Andre pinsedag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-12-25",
+      "name": "Forste juledag",
+      "scope": "national"
+    },
+    {
+      "country": "NO",
+      "date": "2027-12-26",
+      "name": "Andre juledag",
+      "scope": "national"
+    }
+  ],
+  "spotlights_index": [
+    {
+      "slug": "christi-himmelfahrt",
+      "name": "Christi Himmelfahrt",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "karfreitag",
+      "name": "Karfreitag",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "ostern",
+      "name": "Ostern",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "pfingsten",
+      "name": "Pfingsten",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "fronleichnam",
+      "name": "Fronleichnam",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "tag-der-deutschen-einheit",
+      "name": "Tag der Deutschen Einheit",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "reformationstag",
+      "name": "Reformationstag",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "allerheiligen",
+      "name": "Allerheiligen",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "weihnachten",
+      "name": "Weihnachten",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "zeitumstellung",
+      "name": "Zeitumstellung",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "koningsdag",
+      "name": "Koningsdag",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "hemelvaartsdag",
+      "name": "Hemelvaartsdag",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "pasen",
+      "name": "Pasen",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "pinksteren",
+      "name": "Pinksteren",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "bevrijdingsdag",
+      "name": "Bevrijdingsdag",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "goede-vrijdag",
+      "name": "Goede Vrijdag",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "kerst",
+      "name": "Kerst",
+      "source_file": "holiday-spotlights.ts"
+    },
+    {
+      "slug": "zomertijd-wintertijd",
+      "name": "Zomertijd en wintertijd",
+      "source_file": "holiday-spotlights.ts"
+    }
+  ]
+}

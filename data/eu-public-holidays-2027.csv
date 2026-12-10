@@ -1,0 +1,59 @@
+country,iso_date,holiday_name,scope
+DE,2027-01-01,Neujahr,national
+DE,2027-03-26,Karfreitag,national
+DE,2027-03-29,Ostermontag,national
+DE,2027-05-01,Tag der Arbeit,national
+DE,2027-05-06,Christi Himmelfahrt,national
+DE,2027-05-17,Pfingstmontag,national
+DE,2027-10-03,Tag der Deutschen Einheit,national
+DE,2027-12-25,1. Weihnachtstag,national
+DE,2027-12-26,2. Weihnachtstag,national
+NL,2027-01-01,Nieuwjaarsdag,national
+NL,2027-03-28,Eerste Paasdag,national
+NL,2027-03-29,Tweede Paasdag,national
+NL,2027-04-27,Koningsdag,national
+NL,2027-05-05,Bevrijdingsdag,national
+NL,2027-05-06,Hemelvaartsdag,national
+NL,2027-05-16,Eerste Pinksterdag,national
+NL,2027-05-17,Tweede Pinksterdag,national
+NL,2027-12-25,Eerste Kerstdag,national
+NL,2027-12-26,Tweede Kerstdag,national
+FR,2027-01-01,Jour de l'an,national
+FR,2027-03-29,Lundi de Paques,national
+FR,2027-05-01,Fete du Travail,national
+FR,2027-05-06,Ascension,national
+FR,2027-05-08,Victoire 1945,national
+FR,2027-05-17,Lundi de Pentecote,national
+FR,2027-07-14,Fete nationale,national
+FR,2027-08-15,Assomption,national
+FR,2027-11-01,Toussaint,national
+FR,2027-11-11,Armistice 1918,national
+FR,2027-12-25,Noel,national
+GB,2027-01-01,New Year's Day,england_wales
+GB,2027-03-26,Good Friday,england_wales
+GB,2027-03-29,Easter Monday,england_wales
+GB,2027-05-03,Early May Bank Holiday,england_wales
+GB,2027-05-31,Spring Bank Holiday,england_wales
+GB,2027-08-30,Summer Bank Holiday,england_wales
+GB,2027-12-27,Christmas Day (substitute),england_wales
+GB,2027-12-28,Boxing Day (substitute),england_wales
+SE,2027-01-01,Nyarsdagen,national
+SE,2027-01-06,Trettondedag jul,national
+SE,2027-03-26,Langfredagen,national
+SE,2027-03-29,Annandag pask,national
+SE,2027-05-01,Forsta maj,national
+SE,2027-05-06,Kristi himmelsfardsdag,national
+SE,2027-06-06,Sveriges nationaldag,national
+SE,2027-06-26,Midsommardagen,national
+SE,2027-11-06,Alla helgons dag,national
+SE,2027-12-25,Juldagen,national
+SE,2027-12-26,Annandag jul,national
+NO,2027-01-01,Forste nyttarsdag,national
+NO,2027-03-25,Skjaertorsdag,national
+NO,2027-03-26,Langfredag,national
+NO,2027-03-29,Andre paskedag,national
+NO,2027-05-01,Arbeidernes dag,national
+NO,2027-05-06,Kristi himmelfartsdag,national
+NO,2027-05-17,Grunnlovsdag / Andre pinsedag,national
+NO,2027-12-25,Forste juledag,national
+NO,2027-12-26,Andre juledag,national
